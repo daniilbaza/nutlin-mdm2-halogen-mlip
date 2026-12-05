@@ -91,3 +91,6 @@ FullHis96_4I_4HG7,structures/dimers/FullHis96_4I_4HG7.xyz,Full_His96,4-I,FullHis
 FullHis96_4CH3_4HG7,structures/dimers/FullHis96_4CH3_4HG7.xyz,Full_His96,4-CH3,FullHis96_4HG7,18,29,5,40,4.243,0.0,0.0,2.287,,,0.0212
 FullHis96_4CN_4HG7,structures/dimers/FullHis96_4CN_4HG7.xyz,Full_His96,4-CN,FullHis96_4HG7,16,29,6,38,3.416,0.0,0.0,2.704,,,0.0183
 FullHis96_4CF3_4HG7,structures/dimers/FullHis96_4CF3_4HG7.xyz,Full_His96,4-CF3,FullHis96_4HG7,18,29,5,40,4.269,0.0,0.0,2.141,,,0.0185
+FullHis96_4H_4HG7,structures/dimers/FullHis96_4H_4HG7.xyz,Full_His96,4-H,FullHis96_4HG7,15,29,12,37,4.604,0.0,0.0,2.985,,,0.0203
+FullHis96_4OCH3_4HG7,structures/dimers/FullHis96_4OCH3_4HG7.xyz,Full_His96,4-OCH3,FullHis96_4HG7,19,29,1,41,4.32,0.0,0.0,2.862,,,0.0209
+FullHis96_24DiOMe_4HG7,structures/dimers/FullHis96_24DiOMe_4HG7.xyz,Full_His96,"2,4-DiOMe",FullHis96_4HG7,23,29,1,45,4.325,0.0,0.0,2.867,,,0.0227

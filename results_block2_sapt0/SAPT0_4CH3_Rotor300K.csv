@@ -1,0 +1,5 @@
+dimer_id,series,substituent,regime,d_axis_A,theta1_deg,theta2_deg,min_inter_A,vdw_factor,phi_deg,SAPT0_Total_kcal,SAPT0_Elst_kcal,SAPT0_Exch_kcal,SAPT0_Ind_kcal,SAPT0_Disp_kcal,Boltzmann_Weight_300K
+Rotor_4CH3_phi00,Rotor_4CH3,4-CH3,Rotor_phi0,3.332,136.4,115.6,2.521,,0.0,-1.216,-0.912,2.207,-0.626,-1.885,0.2388
+Rotor_4CH3_phi30,Rotor_4CH3,4-CH3,Rotor_phi30,3.332,136.4,115.6,2.391,,30.0,-1.378,-1.373,2.838,-0.834,-2.009,0.3134
+Rotor_4CH3_phi60,Rotor_4CH3,4-CH3,Rotor_phi60,3.332,136.4,115.6,2.516,,60.0,-1.251,-0.935,2.215,-0.64,-1.891,0.2532
+Rotor_4CH3_phi90,Rotor_4CH3,4-CH3,Rotor_phi90,3.332,136.4,115.6,2.835,,90.0,-1.094,-0.519,1.663,-0.458,-1.78,0.1946

@@ -1,0 +1,44 @@
+{
+  "4-F": {
+    "dimer_id": "NMA_4F_Scan180_118",
+    "d_opt_A": 3.528,
+    "vdw_factor": 1.18,
+    "SAPT0_Total_kcal": 0.903
+  },
+  "4-Cl": {
+    "dimer_id": "NMA_4Cl_Scan180_092",
+    "d_opt_A": 3.008,
+    "vdw_factor": 0.92,
+    "SAPT0_Total_kcal": -1.156
+  },
+  "4-Br": {
+    "dimer_id": "NMA_4Br_Scan180_089",
+    "d_opt_A": 2.999,
+    "vdw_factor": 0.89,
+    "SAPT0_Total_kcal": -2.392
+  },
+  "4-I": {
+    "dimer_id": "NMA_4I_Scan180_086",
+    "d_opt_A": 3.01,
+    "vdw_factor": 0.86,
+    "SAPT0_Total_kcal": -4.306
+  },
+  "4-CH3": {
+    "dimer_id": "NMA_4CH3_Scan180_098",
+    "d_opt_A": 3.156,
+    "vdw_factor": 0.98,
+    "SAPT0_Total_kcal": -1.292
+  },
+  "4-CN": {
+    "dimer_id": "NMA_4CN_Scan180_118",
+    "d_opt_A": 3.623,
+    "vdw_factor": 1.18,
+    "SAPT0_Total_kcal": 2.397
+  },
+  "4-CF3": {
+    "dimer_id": "NMA_4CF3_Scan180_104",
+    "d_opt_A": 3.349,
+    "vdw_factor": 1.04,
+    "SAPT0_Total_kcal": -0.107
+  }
+}
