@@ -1,0 +1,15 @@
+name: qm_nutlin
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - psi4=1.11
+  - dftd3-python
+  - simple-dftd3
+  - numpy
+  - pandas
+  - scipy
+  - pip
+  - pip:
+      - pyscf>=2.15
+      - geometric>=1.1

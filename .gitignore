@@ -1,0 +1,6 @@
+*.log
+*.dat
+psi4_scratch/
+results_block*/logs/
+__pycache__/
+*.pyc
