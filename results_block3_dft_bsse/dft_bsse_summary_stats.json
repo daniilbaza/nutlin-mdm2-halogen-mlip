@@ -1,0 +1,74 @@
+{
+  "n_dimers": 42,
+  "ALL_42": {
+    "n": 42,
+    "pearson_r": 0.9862,
+    "spearman_rho": 0.981,
+    "MAE_kcal": 0.577,
+    "RMSE_kcal": 0.804,
+    "mean_BSSE_kcal": 0.145,
+    "max_BSSE_kcal": 0.473
+  },
+  "NMA_Main_29": {
+    "n": 29,
+    "pearson_r": 0.9847,
+    "spearman_rho": 0.9823,
+    "MAE_kcal": 0.491,
+    "RMSE_kcal": 0.715,
+    "mean_BSSE_kcal": 0.086,
+    "max_BSSE_kcal": 0.198
+  },
+  "Full_His96_10": {
+    "n": 10,
+    "pearson_r": 0.9715,
+    "spearman_rho": 0.9394,
+    "MAE_kcal": 0.995,
+    "RMSE_kcal": 1.109,
+    "mean_BSSE_kcal": 0.339,
+    "max_BSSE_kcal": 0.473
+  },
+  "iodine_bsse_audit": {
+    "NMA_4I_Pocket_MD": {
+      "DFT_Raw_kcal": -0.288,
+      "BSSE_kcal": 0.072,
+      "DFT_CP_kcal": -0.216,
+      "ecp_monB_ghost": 0
+    },
+    "NMA_4I_IsoDist_180": {
+      "DFT_Raw_kcal": -2.617,
+      "BSSE_kcal": 0.059,
+      "DFT_CP_kcal": -2.558,
+      "ecp_monB_ghost": 0
+    },
+    "NMA_4I_NormVdW092_180": {
+      "DFT_Raw_kcal": -3.057,
+      "BSSE_kcal": 0.07,
+      "DFT_CP_kcal": -2.987,
+      "ecp_monB_ghost": 0
+    },
+    "NMA_C6F5I_Ref_180": {
+      "DFT_Raw_kcal": -5.548,
+      "BSSE_kcal": 0.1,
+      "DFT_CP_kcal": -5.448,
+      "ecp_monB_ghost": 0
+    },
+    "Trp23_Leu54_4I_MD": {
+      "DFT_Raw_kcal": -0.366,
+      "BSSE_kcal": 0.066,
+      "DFT_CP_kcal": -0.3,
+      "ecp_monB_ghost": 0
+    },
+    "FullHis96_4I_4HG7": {
+      "DFT_Raw_kcal": -3.587,
+      "BSSE_kcal": 0.325,
+      "DFT_CP_kcal": -3.261,
+      "ecp_monB_ghost": 0
+    },
+    "NMA_4I_Scan180_086": {
+      "DFT_Raw_kcal": -3.138,
+      "BSSE_kcal": 0.083,
+      "DFT_CP_kcal": -3.055,
+      "ecp_monB_ghost": 0
+    }
+  }
+}

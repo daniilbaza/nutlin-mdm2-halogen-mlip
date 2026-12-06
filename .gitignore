@@ -1,7 +1,29 @@
-*.log
-*.dat
-psi4_scratch/
-results_block*/logs/
+# Python & Jupyter
 __pycache__/
-*.pyc
+*.py[cod]
+.ipynb_checkpoints/
+
+# Scratch & binary intermediates
 scratch_large_his96/
+scratch_block3_large/
+*.h5
+*.npy
+*.chk
+*.fchk
+*.wfn
+
+# Logs & per-dimer runtime caches (kept locally for fast resume)
+*.log
+results_block2_sapt0/cache/
+results_block2_sapt0/logs/
+results_block3_dft_bsse/cache/
+results_block3_dft_bsse/monomer_cache/
+results_block3_dft_bsse/logs/
+results_block4_qtaim_nci/cache/
+results_block4_qtaim_nci/logs/
+results_block5_methoxy_water/cache/
+results_block5_methoxy_water/logs/
+
+# Local diagnostic scripts & transfer zip archives
+diag_*.py
+*.zip
