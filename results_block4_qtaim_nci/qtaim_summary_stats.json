@@ -1,0 +1,13 @@
+{
+  "method_version": "pyscf215_wb97xd_qtaim_ae_x2ctzvppall_etb18_v1",
+  "n_dimers": 42,
+  "n_unique_geometries": 41,
+  "n_iodine_all_electron_x2c": 7,
+  "max_ecp_count_across_all_42": 0,
+  "total_intermolecular_bcps_found": 77,
+  "max_grad_norm_au_all_bcps": 8.354e-11,
+  "all_grad_norms_below_1e8": true,
+  "max_abs_dE_vs_Block3_non_iodine_Ha": 1.0000007932831068e-08,
+  "nci_cubes_count": 11,
+  "elapsed_minutes": 156.98
+}

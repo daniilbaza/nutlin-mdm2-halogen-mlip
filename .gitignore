@@ -27,3 +27,5 @@ results_block5_methoxy_water/logs/
 # Local diagnostic scripts & transfer zip archives
 diag_*.py
 *.zip
+scratch_block4_large/
+results_block4_qtaim_nci/nci_cubes/
