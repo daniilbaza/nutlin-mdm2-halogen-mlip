@@ -4,15 +4,16 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Scratch & binary intermediates
-scratch_large_his96/
-scratch_block3_large/
+scratch_*/
 *.h5
 *.npy
+*.npz
 *.chk
 *.fchk
 *.wfn
+results_block4_qtaim_nci/nci_cubes/*.cube
 
-# Logs & per-dimer runtime caches (kept locally for fast resume)
+# Runtime caches & logs (kept locally on disk for instant resume)
 *.log
 results_block2_sapt0/cache/
 results_block2_sapt0/logs/
@@ -23,9 +24,10 @@ results_block4_qtaim_nci/cache/
 results_block4_qtaim_nci/logs/
 results_block5_methoxy_water/cache/
 results_block5_methoxy_water/logs/
+results_block6_mlip/cache/
+results_block7_md_mlip/extracted/
+results_block7_md_mlip/traj_cache/
 
-# Local diagnostic scripts & transfer zip archives
+# Local diagnostic scripts & transfer archives
 diag_*.py
 *.zip
-scratch_block4_large/
-results_block4_qtaim_nci/nci_cubes/

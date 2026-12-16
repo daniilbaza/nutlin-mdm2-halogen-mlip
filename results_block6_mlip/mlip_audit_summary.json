@@ -1,0 +1,181 @@
+{
+  "models": [
+    "AIMNet2",
+    "MACE_OFF23_M",
+    "MACE_OFF23_L",
+    "MACE_OMOL"
+  ],
+  "paper1_unique_40": {
+    "AIMNet2": {
+      "N": 40,
+      "Pearson_r": 0.9798,
+      "Spearman_rho": 0.9589,
+      "Slope": 0.845,
+      "Intercept": 0.18,
+      "MAE_kcal": 0.537,
+      "MedAE_kcal": 0.485,
+      "RMSE_kcal": 0.67,
+      "MSE_bias_kcal": 0.327,
+      "MaxAE_kcal": 1.877
+    },
+    "MACE_OFF23_M": {
+      "N": 40,
+      "Pearson_r": 0.8096,
+      "Spearman_rho": 0.7884,
+      "Slope": 0.645,
+      "Intercept": 0.083,
+      "MAE_kcal": 0.823,
+      "MedAE_kcal": 0.413,
+      "RMSE_kcal": 1.539,
+      "MSE_bias_kcal": 0.419,
+      "MaxAE_kcal": 7.57
+    },
+    "MACE_OFF23_L": {
+      "N": 40,
+      "Pearson_r": 0.8937,
+      "Spearman_rho": 0.9158,
+      "Slope": 0.651,
+      "Intercept": 0.031,
+      "MAE_kcal": 0.791,
+      "MedAE_kcal": 0.467,
+      "RMSE_kcal": 1.259,
+      "MSE_bias_kcal": 0.362,
+      "MaxAE_kcal": 5.338
+    },
+    "MACE_OMOL": {
+      "N": 40,
+      "Pearson_r": 0.9922,
+      "Spearman_rho": 0.9891,
+      "Slope": 0.914,
+      "Intercept": -0.311,
+      "MAE_kcal": 0.338,
+      "MedAE_kcal": 0.317,
+      "RMSE_kcal": 0.429,
+      "MSE_bias_kcal": -0.229,
+      "MaxAE_kcal": 1.33
+    }
+  },
+  "angular_damping_MAE_isodist5_kcal": {
+    "AIMNet2": 1.081,
+    "MACE_OFF23_M": 0.677,
+    "MACE_OFF23_L": 0.696,
+    "MACE_OMOL": 0.03
+  },
+  "angular_damping_MAE_hal4_kcal": {
+    "AIMNet2": 1.246,
+    "MACE_OFF23_M": 0.61,
+    "MACE_OFF23_L": 0.657,
+    "MACE_OMOL": 0.031
+  },
+  "rotor_4CH3_300K": {
+    "SAPT0_def2SVPD": {
+      "N_angles": 4,
+      "Boltz300K_kcal": -1.252,
+      "Span_kcal": 0.284
+    },
+    "AIMNet2": {
+      "Boltz300K_kcal": -1.217,
+      "Span_kcal": 0.194
+    },
+    "MACE_OFF23_M": {
+      "Boltz300K_kcal": -1.388,
+      "Span_kcal": 0.088
+    },
+    "MACE_OFF23_L": {
+      "Boltz300K_kcal": -1.201,
+      "Span_kcal": 0.093
+    },
+    "MACE_OMOL": {
+      "Boltz300K_kcal": -1.165,
+      "Span_kcal": 0.206
+    }
+  },
+  "block5a_4OCH3_torsion": {
+    "DFT_wB97XD": {
+      "Barrier_90deg_kcal": 2.992,
+      "dE_180_minus_0_kcal": 0.126
+    },
+    "AIMNet2": {
+      "Barrier_90deg_kcal": 2.483,
+      "Barrier_err_kcal": -0.509,
+      "dE_180_minus_0_kcal": 0.045,
+      "MAE_8pts_kcal": 0.341
+    },
+    "MACE_OFF23_M": {
+      "Barrier_90deg_kcal": 2.737,
+      "Barrier_err_kcal": -0.256,
+      "dE_180_minus_0_kcal": 0.101,
+      "MAE_8pts_kcal": 0.222
+    },
+    "MACE_OFF23_L": {
+      "Barrier_90deg_kcal": 2.906,
+      "Barrier_err_kcal": -0.087,
+      "dE_180_minus_0_kcal": 0.104,
+      "MAE_8pts_kcal": 0.109
+    },
+    "MACE_OMOL": {
+      "Barrier_90deg_kcal": 2.754,
+      "Barrier_err_kcal": -0.239,
+      "dE_180_minus_0_kcal": 0.133,
+      "MAE_8pts_kcal": 0.102
+    }
+  },
+  "block5b_hydration_gaps": {
+    "DFT_Bind_CP": {
+      "4OCH3_minus_4ClHB_kcal": -1.791,
+      "4Cl_XB_minus_HB_kcal": 3.043,
+      "4Br_XB_minus_HB_kcal": 2.613,
+      "4I_XB_minus_HB_kcal": 1.521
+    },
+    "AIMNet2": {
+      "4OCH3_minus_4ClHB_kcal": -2.267,
+      "4Cl_XB_minus_HB_kcal": 4.155,
+      "4Br_XB_minus_HB_kcal": 4.229,
+      "4I_XB_minus_HB_kcal": 4.435
+    },
+    "MACE_OFF23_M": {
+      "4OCH3_minus_4ClHB_kcal": -2.015,
+      "4Cl_XB_minus_HB_kcal": 2.93,
+      "4Br_XB_minus_HB_kcal": 2.686,
+      "4I_XB_minus_HB_kcal": 2.554
+    },
+    "MACE_OFF23_L": {
+      "4OCH3_minus_4ClHB_kcal": -1.816,
+      "4Cl_XB_minus_HB_kcal": 2.972,
+      "4Br_XB_minus_HB_kcal": 2.708,
+      "4I_XB_minus_HB_kcal": 2.78
+    },
+    "MACE_OMOL": {
+      "4OCH3_minus_4ClHB_kcal": -1.689,
+      "4Cl_XB_minus_HB_kcal": 2.792,
+      "4Br_XB_minus_HB_kcal": 2.155,
+      "4I_XB_minus_HB_kcal": 1.041
+    }
+  },
+  "error_correlations_Paper1_40": {
+    "AIMNet2": {
+      "r_err_vs_Exch": 0.3416,
+      "p_Exch": 0.031,
+      "r_err_vs_Disp": -0.4706,
+      "p_Disp": 0.00218
+    },
+    "MACE_OFF23_M": {
+      "r_err_vs_Exch": 0.4081,
+      "p_Exch": 0.00895,
+      "r_err_vs_Disp": -0.2143,
+      "p_Disp": 0.184
+    },
+    "MACE_OFF23_L": {
+      "r_err_vs_Exch": 0.5038,
+      "p_Exch": 0.00092,
+      "r_err_vs_Disp": -0.3734,
+      "p_Disp": 0.0176
+    },
+    "MACE_OMOL": {
+      "r_err_vs_Exch": -0.1678,
+      "p_Exch": 0.301,
+      "r_err_vs_Disp": -0.1384,
+      "p_Disp": 0.394
+    }
+  }
+}

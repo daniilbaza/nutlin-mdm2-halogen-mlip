@@ -1,0 +1,3 @@
+scan_id,substituent,rotor_name,n_scan_pts,I_red_amu_A2,B_rot_cm1,Fourier_RMSE_kcal,E_0deg_kcal,E_90deg_kcal,E_180deg_kcal,dE_180_minus_0_kcal,Barrier_dE_ddagger_kcal,Barrier_phi_deg,P_cis_300K_pct,P_trans_300K_pct,Eff_angle_deg_300K,ZPE_1D_kcal,TS_tors_QM_300K_kcal,TS_free_rotor_300K_kcal,minus_TdS_lock_vs_4Cl_kcal,dG_lock_1well_kcal,k_Eyring_300K_s1,sym_check_180_vs_0_kcal
+4OCH3_para,4-OCH3,para-OCH3 (C5-C4-O1-C0),8,21.414,0.7872,0.0129,0.0,2.9924,0.1256,0.1256,2.9814,90.0,50.0,50.0,146.9,0.0979,1.771,2.3024,1.771,0.4132,42080000000.0,0.1256
+4Cl_rigid_ref,4-Cl,Rigid C-Cl (no torsion),0,0.0,,0.0,0.0,,,0.0,,,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,

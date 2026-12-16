@@ -1,0 +1,17 @@
+{
+  "method_version": "Block5_v1_wB97XD_TZVPD_CHGD2_SAPT0_QTAIM",
+  "parallel_config": "4x2t",
+  "chg_d2_grad_check_max_err_Ha_Bohr": 8.354e-15,
+  "n_torsion_scans": 1,
+  "n_torsion_points": 8,
+  "n_hydration_complexes": 12,
+  "sapt0_vs_dftcp_pearson_r": 0.9795,
+  "sapt0_vs_dftcp_mae_kcal": 0.3852,
+  "all_hydration_bsse_positive": true,
+  "all_hydration_edef_nonneg": true,
+  "max_ecp_monB_ghost": 0,
+  "max_qtaim_ecp_count": 0,
+  "max_qtaim_grad_norm_au": 4.559e-11,
+  "all_qtaim_grad_below_1e8": true,
+  "elapsed_minutes": 271.99
+}

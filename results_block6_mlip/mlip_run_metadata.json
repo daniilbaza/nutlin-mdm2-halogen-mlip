@@ -1,0 +1,32 @@
+{
+  "method_version": "Block6_MLIP_v2_SO3_Block5Bind_OMOL",
+  "active_models": [
+    "AIMNet2",
+    "MACE_OFF23_M",
+    "MACE_OFF23_L",
+    "MACE_OMOL"
+  ],
+  "models": {
+    "AIMNet2": {
+      "device": "cuda",
+      "desc": "aimnet2 canonical (default checkpoint)",
+      "elapsed_sec": 4.37
+    },
+    "MACE_OFF23_M": {
+      "device": "cuda",
+      "desc": "mace_off(medium, float64)",
+      "elapsed_sec": 23.04
+    },
+    "MACE_OFF23_L": {
+      "device": "cuda",
+      "desc": "mace_off(large, float64)",
+      "elapsed_sec": 87.81
+    },
+    "MACE_OMOL": {
+      "device": "cuda",
+      "desc": "mace_omol(default, wB97M-V/OMol25, float64)",
+      "elapsed_sec": 49.64
+    }
+  },
+  "n_paper1_unique": 40
+}
