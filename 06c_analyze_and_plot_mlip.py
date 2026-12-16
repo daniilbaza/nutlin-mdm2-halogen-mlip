@@ -276,7 +276,7 @@ def main():
     axA.set_xlim(lims_a); axA.set_ylim(lims_a)
     axA.set_xlabel(r"Reference $\Delta E_{\mathrm{DFT-CP}}$ ($\omega$B97X-D/def2-TZVPD) [kcal/mol]")
     axA.set_ylabel(r"MLIP $\Delta E_{\mathrm{int}}$ [kcal/mol]")
-    axA.set_title(r"A. Paper #1 Supramolecular Benchmark ($N=40$: $\circ$ NMA/Trp23, $\triangle$ His96, $\star$ C$_6$F$_5$I)")
+    axA.set_title(r"A. Paper #1 Supramolecular Benchmark ($N=40$: $\circ$ NMA/Trp23, $\triangle$ His96, star: C$_6$F$_5$I)")
     axA.legend(loc="upper left", fontsize=8.0, frameon=True)
     axA.grid(True, alpha=0.25)
 
@@ -288,6 +288,7 @@ def main():
         off = (k - (len(bar_spec) - 1) / 2.0) * w_b
         axB.bar(x_b + off, df_ang[col], width=w_b, label=lbl, color=ch, alpha=0.90, edgecolor="black", lw=0.35)
     axB.axhline(0.0, color="black", lw=0.9)
+    axB.set_ylim(-1.95, 2.75)
     axB.axvline(len(isodist_subs) - 0.5, color="#555555", ls=":", lw=1.3)
     axB.text(2.0, axB.get_ylim()[1] * 0.90, r"Isodistant ($\Delta d_{\min}=0$)", ha="center", fontsize=8.5, color="#333333")
     axB.text(5.5, axB.get_ylim()[1] * 0.90, r"$C_{3v}$ ($\Delta d_{\min}>0.58$ Å)", ha="center", fontsize=8.5, color="#555555")
