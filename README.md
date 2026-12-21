@@ -1,6 +1,6 @@
 # The Role of Halogen Bonding in Nutlin-Series p53–MDM2 Inhibitors
 
-Reproducible Linux computational chemistry pipeline for **Paper #1** (`4-H`, `4-F`, `4-Cl`, `4-Br`, `4-I`, `4-CH3`, `4-CF3`, `4-CN`, `4-OCH3`, plus charge-transfer halogen-bond reference `C6F5I`), combining:
+Reproducible Linux computational chemistry pipeline for **Paper The Role of Halogen Bonding in Nutlin-Series p53–MDM2 Inhibitors* (`4-H`, `4-F`, `4-Cl`, `4-Br`, `4-I`, `4-CH3`, `4-CF3`, `4-CN`, `4-OCH3`, plus charge-transfer halogen-bond reference `C6F5I`), combining:
 1. **Ab initio supramolecular benchmarks** (`SAPT0/def2-SVPD`, Boys–Bernardi Counterpoise `wB97X-D/def2-TZVPD`, all-electron scalar-relativistic `sfx2c1e/x2c-TZVPPall` QTAIM Bader topology & 3D NCI, relaxed rotor thermodynamics, and explicit micro-hydration `Ar-X...H2O`).
 2. **Foundation MLIP generational stress-test** (`AIMNet2`, `MACE-OFF23-Medium/Large`, and `MACE-OMOL` trained on OMol25 `wB97M-V/def2-TZVPD`) across anisotropic sigma-hole angular frustration, Pauli steric walls, and hydration motifs.
 3. **300 K MD ensemble quantum rescoring** (`MACE-OMOL`, `float64`) across **1,377 equilibrium conformations** (27 independent 50 ns trajectories, 15–50 ns plateau matched 1:1 to Thermal MM-GBSA frames), decomposing live `Full_His96` binding into direct `His96:C=O` backbone contact (`NMA`) versus imidazole pi-stacking.
