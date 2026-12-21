@@ -1,4 +1,4 @@
-# Frustrated Halogen Bonding and Pocket Hydration in MDM2–Nutlin Complexes: Multi-Level QM and Foundation MLIP Ensemble Audit
+# The Role of Halogen Bonding in Nutlin-Series p53–MDM2 Inhibitors
 
 Reproducible Linux computational chemistry pipeline for **Paper #1** (`4-H`, `4-F`, `4-Cl`, `4-Br`, `4-I`, `4-CH3`, `4-CF3`, `4-CN`, `4-OCH3`, plus charge-transfer halogen-bond reference `C6F5I`), combining:
 1. **Ab initio supramolecular benchmarks** (`SAPT0/def2-SVPD`, Boys–Bernardi Counterpoise `wB97X-D/def2-TZVPD`, all-electron scalar-relativistic `sfx2c1e/x2c-TZVPPall` QTAIM Bader topology & 3D NCI, relaxed rotor thermodynamics, and explicit micro-hydration `Ar-X...H2O`).
